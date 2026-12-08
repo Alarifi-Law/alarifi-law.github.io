@@ -60,6 +60,11 @@ section{padding:95px 0}.title{text-align:center;margin-bottom:55px}
 footer{background:#071d3f;color:#8b95a3;text-align:center;padding:26px;font-size:.85rem}
 .wa{position:fixed;bottom:22px;left:22px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:20}.wa svg{width:30px;fill:#fff}
 @media(max-width:900px){.links a:not(.cta){display:none}.about-grid{grid-template-columns:1fr}.hero-mark{display:none}.vals{grid-template-columns:1fr}}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.sv{background:#fff;padding:24px 22px;border-radius:10px;border-bottom:3px solid transparent;box-shadow:0 3px 14px rgba(10,41,87,.06);transition:.25s}
+.sv:hover{border-color:var(--gold);transform:translateY(-3px)}
+.sv i{font-style:normal;width:46px;height:46px;border-radius:50%;background:var(--gold-l);display:grid;place-items:center;font-size:1.25rem;margin-bottom:12px}
+.sv b{display:block;color:var(--navy);font-size:1.08rem;margin-bottom:4px}.sv span{color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
@@ -107,18 +112,25 @@ footer{background:#071d3f;color:#8b95a3;text-align:center;padding:26px;font-size
 <section id="services">
  <div class="wrap">
   <div class="title"><h2>خدماتنا</h2><p>نغطي جميع مجالات القضاء والتوثيق في المملكة، من أول استشارة إلى تنفيذ الحكم</p></div>
-  <div class="grid">
-   <div class="card"><h3><i>⚖️</i>التقاضي والترافع</h3><ul><li>القضايا التجارية ومنازعات الشركات</li><li>القضايا العمالية والمطالبات الوظيفية</li><li>القضايا العامة والحقوقية</li><li>القضايا الجزائية والدفاع</li><li>الاستئناف والاعتراض على الأحكام</li><li>طلبات إعادة النظر والنقض</li></ul></div>
-   <div class="card"><h3><i>🏛️</i>القضاء الإداري</h3><ul><li>الدعاوى أمام ديوان المظالم</li><li>إلغاء القرارات الإدارية</li><li>دعاوى التعويض ضد الجهات الحكومية</li><li>منازعات العقود الحكومية</li><li>التظلمات الإدارية</li></ul></div>
-   <div class="card"><h3><i>👨‍👩‍👧</i>الأحوال الشخصية</h3><ul><li>الطلاق والخلع والفسخ</li><li>إثبات الرجعة والنفقة والحضانة</li><li>الزيارة وإثبات النسب</li><li>الولاية والوصاية على القاصرين</li><li>الصلح الأسري</li></ul></div>
-   <div class="card"><h3><i>📜</i>التركات والوصايا</h3><ul><li>حصر الورثة وقسمة التركات</li><li>تصفية التركات وإدارتها</li><li>كتابة الوصايا وتوثيقها</li><li>تنفيذ الوصايا والنزاعات عليها</li><li>قسمة الأموال المشتركة</li></ul></div>
-   <div class="card"><h3><i>🕌</i>الأوقاف</h3><ul><li>إنشاء الأوقاف وتوثيق صكوكها</li><li>صياغة شروط الواقف</li><li>إثبات النظارة وتعيين الناظر</li><li>استبدال الوقف ونقله</li><li>محاسبة النظار ومنازعات الأوقاف</li><li>الاستشارات الشرعية للأوقاف</li></ul></div>
-   <div class="card"><h3><i>✍️</i>التوثيق</h3><ul><li>إصدار الوكالات وإلغاؤها</li><li>توثيق العقود والإقرارات</li><li>إفراغ العقارات ونقل الملكية</li><li>توثيق الرهن وفكه</li><li>تأسيس الشركات وتعديل عقودها</li></ul></div>
-   <div class="card"><h3><i>🏢</i>العقار</h3><ul><li>منازعات البيع والشراء</li><li>عقود الإيجار وإخلاء العقار</li><li>الوساطة والتسويق العقاري</li><li>المساهمات والتطوير العقاري</li><li>فحص الصكوك قبل الشراء</li></ul></div>
-   <div class="card"><h3><i>📑</i>العقود والشركات</h3><ul><li>صياغة العقود ومراجعتها</li><li>التفاوض مع الشركات المحلية والأجنبية</li><li>تأسيس الشركات وحوكمتها</li><li>عقود الامتياز والتوريد</li><li>لوائح العمل الداخلية</li></ul></div>
-   <div class="card"><h3><i>💰</i>التنفيذ والتحصيل</h3><ul><li>تنفيذ الأحكام والسندات التنفيذية</li><li>السندات لأمر والشيكات</li><li>تحصيل الديون والمستحقات</li><li>الإعذار والإنذارات القانونية</li></ul></div>
-   <div class="card"><h3><i>🤝</i>التحكيم وتسوية النزاعات</h3><ul><li>التحكيم التجاري والمدني</li><li>الصلح والوساطة</li><li>صياغة شروط التحكيم</li><li>تنفيذ أحكام التحكيم</li></ul></div>
-   <div class="card"><h3><i>💼</i>الاستشارات والدعم القانوني</h3><ul><li>الاستشارات القانونية للأفراد</li><li>الاشتراكات الشهرية للمنشآت</li><li>المذكرات والدراسات القانونية</li><li>مراجعة الامتثال النظامي</li></ul></div>
+  <div class="sgrid">
+   <div class="sv"><i>⚖️</i><b>التقاضي والترافع</b><span>تمثيل الموكلين أمام جميع المحاكم ودوائرها.</span></div>
+   <div class="sv"><i>🏢</i><b>القضايا التجارية</b><span>منازعات الشركات والشركاء والتعاملات التجارية.</span></div>
+   <div class="sv"><i>👷</i><b>القضايا العمالية</b><span>مطالبات الأجور والفصل والساعات الإضافية.</span></div>
+   <div class="sv"><i>🏛️</i><b>القضاء الإداري</b><span>الدعاوى أمام ديوان المظالم والقرارات الإدارية.</span></div>
+   <div class="sv"><i>👨‍👩‍👧</i><b>الأحوال الشخصية</b><span>الطلاق والخلع والنفقة والحضانة والرجعة.</span></div>
+   <div class="sv"><i>📜</i><b>التركات وقسمتها</b><span>حصر الورثة وقسمة التركات وتصفيتها.</span></div>
+   <div class="sv"><i>🖋️</i><b>الوصايا</b><span>كتابة الوصايا وتوثيقها وتنفيذها.</span></div>
+   <div class="sv"><i>🕌</i><b>الأوقاف</b><span>إنشاء الأوقاف وتوثيقها والنظارة عليها.</span></div>
+   <div class="sv"><i>✍️</i><b>التوثيق</b><span>الوكالات والعقود والإقرارات وإفراغ العقارات.</span></div>
+   <div class="sv"><i>🏠</i><b>القضايا العقارية</b><span>منازعات البيع والإيجار والإخلاء والمساهمات.</span></div>
+   <div class="sv"><i>📑</i><b>العقود والاتفاقيات</b><span>صياغة العقود ومراجعتها والتفاوض عليها.</span></div>
+   <div class="sv"><i>🏗️</i><b>تأسيس الشركات</b><span>التأسيس وعقود الشراكة والحوكمة.</span></div>
+   <div class="sv"><i>💰</i><b>التنفيذ والتحصيل</b><span>تنفيذ الأحكام والسندات لأمر وتحصيل الديون.</span></div>
+   <div class="sv"><i>🤝</i><b>التحكيم والصلح</b><span>التحكيم وتسوية النزاعات خارج المحاكم.</span></div>
+   <div class="sv"><i>🛡️</i><b>القضايا الجزائية</b><span>الدفاع والتمثيل في الدعاوى الجزائية.</span></div>
+   <div class="sv"><i>🔁</i><b>الاستئناف</b><span>الاعتراض على الأحكام وطلبات إعادة النظر.</span></div>
+   <div class="sv"><i>💡</i><b>الاستشارات القانونية</b><span>آراء قانونية مكتوبة للأفراد والمنشآت.</span></div>
+   <div class="sv"><i>📆</i><b>الدعم القانوني للمنشآت</b><span>اشتراكات شهرية تغطي احتياج المنشأة.</span></div>
   </div>
  </div>
 </section>
